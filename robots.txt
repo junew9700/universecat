@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manifestuniversecat.com/sitemap.xml
